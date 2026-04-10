@@ -1,0 +1,10 @@
+streamlit
+groq
+openai-whisper
+python-dotenv
+pydantic
+reportlab
+streamlit-authenticator
+pyyaml
+gtts
+google-genai
